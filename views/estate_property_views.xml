@@ -1,0 +1,12 @@
+<odoo>
+    <record id="estate_property_view_form_inherit" model="ir.ui.view">
+        <field name="name">estate.property.form.inherit</field>
+        <field name="model">estate.property</field>
+        <field name="inherit_id" ref="estate.estate_property_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//button[@name='sell_property']" position="after">
+                <field name="state" invisible="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
