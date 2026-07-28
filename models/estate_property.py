@@ -1,14 +1,14 @@
-from odoo import api, fields, models
+from odoo import fields, models
 
 class EstateProperty(models.Model):
     _inherit = "estate.property"
 
-    def _compute_profit(self):
+    def sell_property(self):
         res = super().sell_property()
 
         for record in self:
             self.env["account.move"].create({
-                "partener_id": record.buyer_id.id,
+                "partner_id": record.buyer_id.id,
                 "move_type": "out_invoice",
                 "invoice_line_ids": [
                     fields.Command.create({
@@ -23,4 +23,5 @@ class EstateProperty(models.Model):
                     })
                 ]
             })
-    
+
+        return res
