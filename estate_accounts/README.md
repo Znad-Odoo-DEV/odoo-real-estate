@@ -1,6 +1,6 @@
 # Real Estate Accounts (`estate_accounts`)
 
-Accounting bridge for the [`estate`](https://github.com/Znad-Odoo-DEV/estate) module. When a property is sold, a customer invoice is generated automatically.
+Accounting bridge for the [`estate`](../estate) module. When a property is sold, a customer invoice is generated automatically.
 
 ## What it does
 
@@ -13,7 +13,7 @@ Extends `estate.property` so that selling a property creates an `account.move` (
 
 ## Installation
 
-Copy the `estate_accounts` folder into your Odoo addons path, then:
+Put this repository on your Odoo addons path (`estate` is in it too), then:
 
 ```bash
 ./odoo-bin -c odoo.conf -u estate_accounts -d <database>

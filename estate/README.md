@@ -19,7 +19,7 @@ Odoo module for managing real estate properties, property types, tags, and buyer
 
 ## Installation
 
-Copy the `estate` folder into your Odoo addons path, then:
+Put this repository on your Odoo addons path, then:
 
 ```bash
 ./odoo-bin -c odoo.conf -u estate -d <database>
